@@ -3,6 +3,7 @@
 To ensure your level integrates seamlessly with The Control Lab ecosystem, follow this standardised process to set up a new experiment.
 
 ## 1. Duplicate the Template
+![EControlLab_ExperimentState](media/EControlLab.png)  
 All experiments must originate from the provided template to ensure core networking and lobby systems function correctly.
 
 * Navigate to `Content/Experiments/Template_Game`.
