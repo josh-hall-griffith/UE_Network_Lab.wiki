@@ -7,7 +7,7 @@ Welcome to the official developer documentation for The Control Lab. This wiki c
 ## 🏗️ Architecture & Systems
 Understand the mechanics of the lab to build stable, performant experiments.
 
-* **[Network Synchronization](Network-Synchronization):** A deep dive into the server-authoritative model, `RepNotify` variables, and state management.
+* **[Network Synchronisation](Network-Synchronisation):** A deep dive into the server-authoritative model, `RepNotify` variables, and state management.
 * **[Game State Machine](Game-State-Machine):** Overview of the `EControlLab_ExperimentState` and how to handle transitions between Lobby, Playing, and Game Over.
 * **[Core Classes](Core-Classes):** Reference documentation for the base `GameState`, `PlayerController`, and `PlayerState` classes.
 
