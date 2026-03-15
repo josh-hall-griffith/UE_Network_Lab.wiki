@@ -16,7 +16,6 @@ Standardized procedures to ensure your work integrates with the ecosystem.
 
 * **[Creating a New Experiment](Creating-a-New-Experiment):** Comprehensive guide on duplicating the template, asset naming conventions, and `World Settings` configuration.
 * **[Technical Standards](Technical-Standards):** Mandatory performance guidelines, including material constraints and folder structures.
-* **[Input Schema](Input-Schema):** The standardized mapping for all laboratory experiments to ensure compatibility across all controller types.
 
 ## ❓ Troubleshooting & FAQs
 * **Session Discovery:** Common pitfalls with server browser initialization.
