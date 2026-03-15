@@ -7,7 +7,7 @@ The Control Lab uses a robust, state-driven architecture to manage the flow of m
 ## Experiment States
 
 The `experimentState` variable acts as the authoritative driver for the game flow. Changes made on the server are automatically replicated to all clients.
-
+![EControlLab_ExperimentState](media/EControlLab.png)  
 | State | Description |
 | :--- | :--- |
 | **MainMenu** | The initial state for server discovery and session management. |
