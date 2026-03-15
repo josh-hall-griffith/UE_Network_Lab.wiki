@@ -36,11 +36,13 @@ Open your duplicated Data Asset (`PDA_ExperimentDef`) and complete the details p
 * **Experiment ID:** Assign a unique integer (consult your instructor for the current range).
 
 ## 5. Map World Settings
+![WorldSettings](media/WorldSettings.png)
 After duplicating the template map, you must configure the world to use your custom classes. Open **World Settings** and ensure the **GameMode Override** is set to a GameMode class that uses your new character and state classes.
 
 
 
 ### GameMode Settings
+![GameMode](media/GameMode.png)
 When using a new custom game mode, ensure you select custom settings for:
 * Game State Class
 * Player Controller Class
