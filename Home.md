@@ -12,13 +12,14 @@ Understand the mechanics of the lab to build stable, performant experiments.
 * **[Core Classes](Core-Classes):** Reference documentation for the base `GameState`, `PlayerController`, and `PlayerState` classes.
 
 ## 🕹️ Development Workflow
-Standardized procedures to ensure your work integrates with the ecosystem.
+Standardised procedures to ensure your work integrates with the ecosystem.
 
 * **[Creating a New Experiment](Creating-a-New-Experiment):** Comprehensive guide on duplicating the template, asset naming conventions, and `World Settings` configuration.
 * **[Technical Standards](Technical-Standards):** Mandatory performance guidelines, including material constraints and folder structures.
 
 ## ❓ Troubleshooting & FAQs
-* **Session Discovery:** Common pitfalls with server browser initialization.
+[FAQ](https://github.com/josh-hall-griffith/UE_Network_Lab/wiki/FAQ)
+* **Session Discovery:** Common pitfalls with server browser initialisation.
 * **Networking Limits:** Best practices for staying within the 60-second Pass/Fail loop.
 * **Plugin Dependencies:** Troubleshooting issues with the `Advanced Sessions` plugin.
 
