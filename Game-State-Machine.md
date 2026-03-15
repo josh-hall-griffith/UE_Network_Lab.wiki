@@ -16,6 +16,13 @@ The `experimentState` variable acts as the authoritative driver for the game flo
 | **GamePaused** | The state triggered when the game is paused. |
 | **GameOver** | The final state, triggered when the 60-second timer hits zero or a victory condition is met. |
 
+![Game State Variables](media/gameStateVars.png)  
+## Base Variables include:  
+*   **remainingTime (float):** Stored in the `GameState`. This uses **RepNotify** (`OnRep_RemainingTime`) to ensure every client's `WBP_HUD_TIMER` is synchronised with the server's authoritative clock.
+*   **winnerID (int):** Defaulting to `0` (no winner), this is updated on the Server and replicated to all clients to display the victory screen.
+*   **experimentState (EControlLab_ExperimentState):** Defaulting to `MainMenu`, this is updated on the Server and replicated to all clients. Bind events to this to trigger GUI Widgets. Or Set this variable to trigger game state change e.g. game over.
+*   **Session Cleanup:** If the **Host** exits the session, a custom cleanup event triggers to return all connected clients back to the Main Menu automatically.
+
 ## Implementation & Usage
 
 ### 1. State Synchronisation
